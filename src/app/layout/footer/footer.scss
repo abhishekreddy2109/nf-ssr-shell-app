@@ -1,0 +1,109 @@
+.shell-footer {
+  background: var(--color-surface);
+  color: var(--color-text);
+  margin-top: 4rem;
+  border-top: 1px solid var(--color-border);
+}
+
+/* ─── Main Grid ─────────────────────────────────────────── */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 2rem;
+  padding-block: 3rem;
+}
+
+/* ─── Brand ─────────────────────────────────────────────── */
+.footer-brand {
+  max-width: 420px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.brand-icon {
+  color: var(--color-gold-mid);
+  font-size: 1.4rem;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--color-gold-mid), var(--color-gold-light));
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.brand-description {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* ─── Sections ─────────────────────────────────────────── */
+.footer-title {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: var(--color-text-on-dark);
+}
+
+.footer-links ul,
+.footer-company ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footer-links a,
+.footer-company a {
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-company a:hover {
+  color: var(--color-gold-light);
+}
+
+/* ─── Bottom ───────────────────────────────────────────── */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.footer-made {
+  text-align: right;
+}
+
+/* ─── Mobile ───────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-block: 2.5rem;
+  }
+
+  .footer-bottom-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-made {
+    text-align: left;
+  }
+}

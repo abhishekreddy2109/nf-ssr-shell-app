@@ -1,0 +1,121 @@
+.hero {
+  background: linear-gradient(135deg, var(--color-surface), var(--color-surface-mid));
+
+  color: var(--color-text-on-dark);
+  padding-block: 5rem;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  min-height: 420px;
+}
+
+.hero-copy {
+  max-width: 720px;
+}
+
+.eyebrow {
+  color: var(--color-gold-light);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  margin-bottom: 1.5rem;
+}
+
+.hero-description {
+  max-width: 620px;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ─── Features ───────────────────────────────────────── */
+.features {
+  padding-block: 5rem;
+}
+
+.section-heading {
+  margin-bottom: 2.5rem;
+}
+
+.section-kicker {
+  color: var(--color-gold);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+  color: var(--color-text-dark);
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.feature-card {
+  padding: 2rem;
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.feature-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: var(--color-text-dark);
+}
+
+.feature-description {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.feature-link {
+  color: var(--color-gold);
+  font-weight: 700;
+}
+
+.feature-link:hover {
+  color: var(--color-gold-mid);
+}
+
+/* ─── Mobile ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-block: 4rem;
+  }
+
+  .features {
+    padding-block: 4rem;
+  }
+}

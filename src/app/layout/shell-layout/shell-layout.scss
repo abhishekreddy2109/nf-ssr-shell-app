@@ -1,0 +1,19 @@
+:host {
+  display: block;
+}
+
+.shell-body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.shell-main {
+  flex: 1;
+  width: 100%;
+}
+
+/* Helps prevent layout shift */
+.shell-main:empty {
+  min-height: 50vh;
+}

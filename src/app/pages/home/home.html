@@ -1,0 +1,52 @@
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Trusted Gold Ecosystem</p>
+
+      <h1 class="hero-title">Discover Shops, Explore Ornaments, Track Gold Rates</h1>
+
+      <p class="hero-description">
+        GoldBazaar connects customers with trusted jewellery businesses, premium ornament
+        collections, and live gold market insights — all in one platform.
+      </p>
+
+      <div class="hero-actions">
+        <a routerLink="/shops" class="btn btn-gold"> Start Exploring </a>
+
+        <a routerLink="/gold-rates" class="btn btn-outline-gold"> Live Gold Rates </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container">
+    <div class="section-heading">
+      <p class="section-kicker">Platform Features</p>
+
+      <h2 class="section-title">Explore GoldBazaar Services</h2>
+    </div>
+
+    <div class="feature-grid">
+      @for (feature of features; track feature.title) {
+        <article class="feature-card card">
+          <div class="feature-icon" aria-hidden="true">
+            {{ feature.icon }}
+          </div>
+
+          <h3 class="feature-title">
+            {{ feature.title }}
+          </h3>
+
+          <p class="feature-description">
+            {{ feature.description }}
+          </p>
+
+          <a [routerLink]="feature.route" class="feature-link">
+            {{ feature.cta }}
+          </a>
+        </article>
+      }
+    </div>
+  </div>
+</section>

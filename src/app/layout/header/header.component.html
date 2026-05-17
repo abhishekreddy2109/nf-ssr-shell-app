@@ -1,0 +1,55 @@
+<header class="shell-header" role="banner">
+  <div class="header-inner container">
+
+    <a routerLink="/" class="brand" aria-label="GoldBazaar Home" (click)="closeMenu()">
+      <span class="brand-icon" aria-hidden="true">◆</span>
+      <span class="brand-name">GoldBazaar</span>
+    </a>
+
+    <nav class="main-nav" role="navigation" aria-label="Main navigation">
+      <ul class="nav-list" [class.open]="menuOpen()">
+        <li>
+          <a routerLink="/shops"
+             routerLinkActive="active"
+             class="nav-link"
+             (click)="closeMenu()">
+            <span class="nav-icon" aria-hidden="true">🏪</span>
+            Shops
+          </a>
+        </li>
+        <li>
+          <a routerLink="/ornaments"
+             routerLinkActive="active"
+             class="nav-link"
+             (click)="closeMenu()">
+            <span class="nav-icon" aria-hidden="true">💎</span>
+            Ornaments
+          </a>
+        </li>
+        <li>
+          <a routerLink="/gold-rates"
+             routerLinkActive="active"
+             class="nav-link"
+             (click)="closeMenu()">
+            <span class="nav-icon" aria-hidden="true">📈</span>
+            Gold Rates
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <button class="menu-toggle"
+            type="button"
+            [attr.aria-expanded]="menuOpen()"
+            aria-controls="main-nav"
+            aria-label="Toggle navigation"
+            (click)="toggleMenu()">
+      <span class="hamburger" [class.open]="menuOpen()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+  </div>
+</header>
